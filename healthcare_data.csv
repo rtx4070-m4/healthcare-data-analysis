@@ -1,0 +1,501 @@
+Patient_ID,Age,Gender,Disease,Treatment,Admission_Date,Discharge_Date,Outcome,Hospital,Cost
+1,19,Male,Cancer,Chemotherapy,2023-09-02,2023-09-06,Not Recovered,City Hospital,3248
+2,20,Male,Diabetes,Insulin Therapy,2023-11-02,2023-11-05,Not Recovered,City Hospital,7454
+3,18,Female,Hypertension,Blood Pressure Control,2023-12-20,2023-12-21,Recovered,Central Healthcare,1541
+4,45,Male,Hypertension,Blood Pressure Control,2023-03-06,2023-03-21,Recovered,City Hospital,9229
+5,65,Female,Heart Disease,Cardiac Medication,2023-08-08,2023-08-22,Under Treatment,City Hospital,807
+6,85,Female,Hypertension,Blood Pressure Control,2023-06-18,2023-06-29,Not Recovered,Green Valley Clinic,9314
+7,45,Female,Heart Disease,Cardiac Medication,2023-11-01,2023-11-09,Under Treatment,Metro Medical Center,1021
+8,82,Female,Hypertension,Blood Pressure Control,2023-06-18,2023-06-25,Recovered,City Hospital,4056
+9,19,Male,Asthma,Inhaler Therapy,2023-07-13,2023-07-22,Not Recovered,City Hospital,7341
+10,71,Female,Hypertension,Blood Pressure Control,2023-09-13,2023-09-24,Under Treatment,Central Healthcare,4435
+11,35,Female,Cancer,Chemotherapy,2023-05-28,2023-06-07,Not Recovered,City Hospital,2800
+12,38,Male,Cancer,Chemotherapy,2023-04-08,2023-04-18,Under Treatment,City Hospital,1045
+13,47,Female,Asthma,Inhaler Therapy,2023-11-19,2023-11-20,Not Recovered,Green Valley Clinic,2098
+14,27,Male,Cancer,Chemotherapy,2023-11-28,2023-12-01,Recovered,Metro Medical Center,6121
+15,61,Female,Asthma,Inhaler Therapy,2023-01-10,2023-01-18,Not Recovered,City Hospital,4824
+16,71,Female,Hypertension,Blood Pressure Control,2023-08-24,2023-08-27,Under Treatment,Central Healthcare,3696
+17,62,Male,Cancer,Chemotherapy,2023-11-22,2023-11-26,Recovered,City Hospital,7278
+18,40,Male,Pneumonia,Antibiotics,2023-10-19,2023-10-26,Under Treatment,Green Valley Clinic,7762
+19,20,Male,Hypertension,Blood Pressure Control,2023-12-23,2024-01-05,Not Recovered,City Hospital,9342
+20,66,Female,Pneumonia,Antibiotics,2023-02-23,2023-03-07,Recovered,Metro Medical Center,8779
+21,59,Male,Hypertension,Blood Pressure Control,2023-11-25,2023-12-01,Recovered,Central Healthcare,1672
+22,49,Female,Hypertension,Blood Pressure Control,2023-06-28,2023-07-01,Under Treatment,Metro Medical Center,6983
+23,62,Male,Heart Disease,Cardiac Medication,2023-01-17,2023-02-01,Not Recovered,Central Healthcare,3309
+24,65,Male,Diabetes,Insulin Therapy,2023-07-10,2023-07-23,Recovered,Central Healthcare,8098
+25,35,Female,Diabetes,Insulin Therapy,2023-08-06,2023-08-17,Under Treatment,Central Healthcare,8493
+26,22,Male,Heart Disease,Cardiac Medication,2023-08-05,2023-08-09,Not Recovered,Green Valley Clinic,6170
+27,71,Female,Cancer,Chemotherapy,2023-04-06,2023-04-12,Under Treatment,Metro Medical Center,9932
+28,62,Male,Cancer,Chemotherapy,2023-11-15,2023-11-23,Recovered,City Hospital,4139
+29,53,Female,Hypertension,Blood Pressure Control,2023-04-13,2023-04-21,Not Recovered,Central Healthcare,4802
+30,41,Male,Heart Disease,Cardiac Medication,2023-01-01,2023-01-02,Recovered,Green Valley Clinic,983
+31,20,Female,Diabetes,Insulin Therapy,2023-03-05,2023-03-16,Recovered,Metro Medical Center,5973
+32,69,Female,Diabetes,Insulin Therapy,2023-09-03,2023-09-05,Not Recovered,Green Valley Clinic,4856
+33,77,Female,Hypertension,Blood Pressure Control,2023-06-18,2023-07-03,Recovered,Green Valley Clinic,7094
+34,31,Male,Cancer,Chemotherapy,2023-05-13,2023-05-19,Recovered,Metro Medical Center,1013
+35,62,Female,Pneumonia,Antibiotics,2023-08-21,2023-08-31,Recovered,Green Valley Clinic,9974
+36,58,Male,Cancer,Chemotherapy,2023-06-26,2023-07-06,Recovered,Green Valley Clinic,7252
+37,26,Male,Asthma,Inhaler Therapy,2023-02-27,2023-03-04,Not Recovered,City Hospital,6228
+38,23,Female,Pneumonia,Antibiotics,2023-01-03,2023-01-04,Under Treatment,Green Valley Clinic,4678
+39,27,Male,Diabetes,Insulin Therapy,2023-10-22,2023-10-29,Recovered,Metro Medical Center,5064
+40,63,Female,Pneumonia,Antibiotics,2023-07-31,2023-08-07,Not Recovered,Green Valley Clinic,3156
+41,60,Male,Pneumonia,Antibiotics,2023-03-08,2023-03-23,Recovered,Central Healthcare,5812
+42,32,Male,Cancer,Chemotherapy,2023-05-06,2023-05-16,Under Treatment,Central Healthcare,7673
+43,49,Male,Cancer,Chemotherapy,2023-09-26,2023-10-06,Recovered,City Hospital,3120
+44,75,Male,Heart Disease,Cardiac Medication,2023-07-25,2023-08-03,Recovered,Central Healthcare,2718
+45,72,Male,Pneumonia,Antibiotics,2023-10-05,2023-10-06,Recovered,Green Valley Clinic,9237
+46,56,Male,Heart Disease,Cardiac Medication,2023-05-09,2023-05-15,Under Treatment,Central Healthcare,3482
+47,19,Male,Heart Disease,Cardiac Medication,2023-12-26,2024-01-03,Recovered,Central Healthcare,5664
+48,79,Male,Asthma,Inhaler Therapy,2023-07-28,2023-08-01,Under Treatment,City Hospital,2677
+49,60,Male,Heart Disease,Cardiac Medication,2023-09-17,2023-09-20,Not Recovered,City Hospital,4000
+50,38,Male,Cancer,Chemotherapy,2023-09-25,2023-10-10,Not Recovered,City Hospital,2191
+51,58,Male,Hypertension,Blood Pressure Control,2023-11-02,2023-11-13,Under Treatment,City Hospital,2889
+52,77,Male,Diabetes,Insulin Therapy,2023-06-22,2023-07-02,Not Recovered,City Hospital,7025
+53,75,Male,Diabetes,Insulin Therapy,2023-09-18,2023-09-27,Under Treatment,Metro Medical Center,9612
+54,60,Male,Pneumonia,Antibiotics,2023-06-11,2023-06-12,Not Recovered,City Hospital,1830
+55,70,Male,Heart Disease,Cardiac Medication,2023-02-12,2023-02-15,Not Recovered,Metro Medical Center,5905
+56,37,Female,Diabetes,Insulin Therapy,2023-11-05,2023-11-19,Under Treatment,Green Valley Clinic,2732
+57,40,Female,Diabetes,Insulin Therapy,2023-01-15,2023-01-29,Under Treatment,Central Healthcare,602
+58,20,Male,Diabetes,Insulin Therapy,2023-07-13,2023-07-26,Under Treatment,City Hospital,4876
+59,19,Male,Pneumonia,Antibiotics,2023-12-29,2024-01-09,Not Recovered,Metro Medical Center,7922
+60,60,Female,Pneumonia,Antibiotics,2023-06-01,2023-06-16,Not Recovered,City Hospital,1824
+61,23,Female,Hypertension,Blood Pressure Control,2023-08-11,2023-08-19,Recovered,City Hospital,576
+62,82,Female,Cancer,Chemotherapy,2023-02-04,2023-02-12,Under Treatment,City Hospital,2410
+63,43,Male,Cancer,Chemotherapy,2023-02-28,2023-03-09,Under Treatment,Central Healthcare,6514
+64,21,Female,Heart Disease,Cardiac Medication,2023-10-19,2023-11-03,Recovered,City Hospital,6607
+65,44,Male,Cancer,Chemotherapy,2023-11-11,2023-11-23,Not Recovered,Green Valley Clinic,9769
+66,44,Female,Cancer,Chemotherapy,2023-01-29,2023-02-07,Recovered,Metro Medical Center,3122
+67,64,Male,Asthma,Inhaler Therapy,2023-12-18,2023-12-20,Recovered,City Hospital,590
+68,54,Male,Diabetes,Insulin Therapy,2023-08-11,2023-08-25,Recovered,City Hospital,5591
+69,74,Female,Asthma,Inhaler Therapy,2023-12-26,2023-12-28,Not Recovered,City Hospital,3210
+70,54,Female,Heart Disease,Cardiac Medication,2023-01-28,2023-02-12,Under Treatment,Green Valley Clinic,5046
+71,84,Female,Pneumonia,Antibiotics,2023-07-28,2023-08-08,Under Treatment,City Hospital,9607
+72,75,Female,Cancer,Chemotherapy,2023-10-09,2023-10-15,Recovered,Metro Medical Center,6194
+73,82,Male,Heart Disease,Cardiac Medication,2023-04-12,2023-04-19,Recovered,Metro Medical Center,2299
+74,21,Female,Hypertension,Blood Pressure Control,2023-11-26,2023-12-06,Recovered,Metro Medical Center,9549
+75,55,Female,Hypertension,Blood Pressure Control,2023-06-04,2023-06-08,Under Treatment,Central Healthcare,3622
+76,32,Male,Pneumonia,Antibiotics,2023-05-05,2023-05-13,Recovered,City Hospital,5893
+77,44,Male,Heart Disease,Cardiac Medication,2023-04-27,2023-05-01,Under Treatment,Central Healthcare,853
+78,49,Female,Cancer,Chemotherapy,2023-01-14,2023-01-21,Not Recovered,Central Healthcare,6401
+79,45,Male,Pneumonia,Antibiotics,2023-03-03,2023-03-04,Under Treatment,Green Valley Clinic,9548
+80,41,Female,Cancer,Chemotherapy,2023-03-30,2023-04-12,Not Recovered,Green Valley Clinic,4559
+81,46,Male,Heart Disease,Cardiac Medication,2023-12-30,2024-01-04,Under Treatment,Central Healthcare,3470
+82,39,Female,Diabetes,Insulin Therapy,2023-10-20,2023-11-01,Not Recovered,Metro Medical Center,2116
+83,76,Female,Hypertension,Blood Pressure Control,2023-07-03,2023-07-08,Recovered,Central Healthcare,8449
+84,62,Female,Heart Disease,Cardiac Medication,2023-04-02,2023-04-04,Under Treatment,Green Valley Clinic,8060
+85,64,Female,Heart Disease,Cardiac Medication,2023-06-24,2023-06-27,Under Treatment,Metro Medical Center,8510
+86,36,Female,Diabetes,Insulin Therapy,2023-04-30,2023-05-11,Recovered,Green Valley Clinic,2488
+87,64,Female,Diabetes,Insulin Therapy,2023-01-09,2023-01-14,Under Treatment,City Hospital,5613
+88,42,Male,Asthma,Inhaler Therapy,2023-10-31,2023-11-14,Not Recovered,Green Valley Clinic,2195
+89,71,Male,Hypertension,Blood Pressure Control,2023-10-29,2023-10-30,Under Treatment,Central Healthcare,7663
+90,33,Male,Cancer,Chemotherapy,2023-10-25,2023-10-28,Recovered,Green Valley Clinic,4509
+91,42,Female,Heart Disease,Cardiac Medication,2023-11-30,2023-12-07,Under Treatment,City Hospital,7795
+92,70,Male,Asthma,Inhaler Therapy,2023-06-22,2023-07-02,Recovered,Green Valley Clinic,5399
+93,41,Female,Asthma,Inhaler Therapy,2023-10-04,2023-10-16,Under Treatment,Metro Medical Center,9814
+94,38,Female,Asthma,Inhaler Therapy,2023-03-19,2023-03-20,Recovered,Metro Medical Center,9694
+95,74,Female,Pneumonia,Antibiotics,2023-03-13,2023-03-16,Not Recovered,City Hospital,6805
+96,50,Female,Hypertension,Blood Pressure Control,2023-12-28,2024-01-03,Recovered,Green Valley Clinic,8019
+97,44,Female,Asthma,Inhaler Therapy,2023-04-23,2023-05-08,Not Recovered,Central Healthcare,4756
+98,51,Female,Pneumonia,Antibiotics,2023-09-15,2023-09-17,Not Recovered,City Hospital,4785
+99,23,Female,Pneumonia,Antibiotics,2023-12-27,2024-01-02,Under Treatment,City Hospital,723
+100,27,Female,Diabetes,Insulin Therapy,2023-04-23,2023-04-26,Recovered,Metro Medical Center,4783
+101,62,Male,Cancer,Chemotherapy,2023-05-22,2023-06-01,Recovered,Central Healthcare,4687
+102,52,Female,Cancer,Chemotherapy,2023-10-09,2023-10-11,Under Treatment,Metro Medical Center,7812
+103,71,Male,Heart Disease,Cardiac Medication,2023-12-28,2024-01-02,Not Recovered,Metro Medical Center,7589
+104,63,Male,Hypertension,Blood Pressure Control,2023-03-29,2023-04-10,Recovered,City Hospital,4585
+105,63,Female,Cancer,Chemotherapy,2023-05-01,2023-05-09,Not Recovered,City Hospital,4225
+106,25,Male,Asthma,Inhaler Therapy,2023-12-18,2023-12-20,Under Treatment,Central Healthcare,4869
+107,85,Female,Diabetes,Insulin Therapy,2023-01-16,2023-01-30,Not Recovered,City Hospital,1239
+108,73,Female,Pneumonia,Antibiotics,2023-05-15,2023-05-17,Recovered,Central Healthcare,6927
+109,84,Male,Asthma,Inhaler Therapy,2023-05-15,2023-05-25,Recovered,City Hospital,8469
+110,62,Female,Diabetes,Insulin Therapy,2023-01-08,2023-01-14,Not Recovered,Central Healthcare,5017
+111,23,Female,Asthma,Inhaler Therapy,2023-07-09,2023-07-13,Under Treatment,City Hospital,6700
+112,33,Female,Diabetes,Insulin Therapy,2023-07-19,2023-08-03,Under Treatment,Metro Medical Center,8447
+113,74,Male,Hypertension,Blood Pressure Control,2023-12-20,2024-01-02,Not Recovered,Metro Medical Center,9981
+114,72,Male,Diabetes,Insulin Therapy,2023-05-16,2023-05-25,Under Treatment,Green Valley Clinic,9045
+115,69,Male,Heart Disease,Cardiac Medication,2023-12-13,2023-12-19,Not Recovered,Green Valley Clinic,2275
+116,40,Male,Hypertension,Blood Pressure Control,2023-11-17,2023-11-25,Recovered,Green Valley Clinic,2600
+117,75,Male,Heart Disease,Cardiac Medication,2023-06-26,2023-07-03,Not Recovered,Central Healthcare,946
+118,30,Male,Asthma,Inhaler Therapy,2023-02-11,2023-02-25,Recovered,City Hospital,8791
+119,81,Male,Pneumonia,Antibiotics,2023-12-20,2023-12-27,Under Treatment,Green Valley Clinic,4381
+120,60,Female,Asthma,Inhaler Therapy,2023-04-02,2023-04-06,Recovered,Central Healthcare,7279
+121,81,Female,Pneumonia,Antibiotics,2023-01-30,2023-02-01,Not Recovered,City Hospital,5202
+122,81,Male,Cancer,Chemotherapy,2023-06-10,2023-06-14,Recovered,City Hospital,1927
+123,65,Female,Hypertension,Blood Pressure Control,2023-01-08,2023-01-15,Not Recovered,City Hospital,7832
+124,58,Male,Heart Disease,Cardiac Medication,2023-08-23,2023-08-27,Not Recovered,City Hospital,6862
+125,56,Female,Cancer,Chemotherapy,2023-07-31,2023-08-14,Recovered,Central Healthcare,6255
+126,22,Male,Asthma,Inhaler Therapy,2023-01-13,2023-01-18,Recovered,Central Healthcare,8441
+127,58,Male,Pneumonia,Antibiotics,2023-04-28,2023-05-03,Not Recovered,Metro Medical Center,1587
+128,42,Male,Cancer,Chemotherapy,2023-11-18,2023-11-21,Not Recovered,Green Valley Clinic,6851
+129,33,Male,Heart Disease,Cardiac Medication,2023-06-23,2023-06-28,Under Treatment,Green Valley Clinic,1194
+130,78,Female,Diabetes,Insulin Therapy,2023-01-15,2023-01-26,Not Recovered,Green Valley Clinic,4598
+131,66,Female,Heart Disease,Cardiac Medication,2023-09-15,2023-09-25,Recovered,Metro Medical Center,8399
+132,38,Female,Diabetes,Insulin Therapy,2023-08-05,2023-08-18,Under Treatment,Metro Medical Center,511
+133,68,Male,Hypertension,Blood Pressure Control,2023-07-28,2023-08-06,Recovered,Metro Medical Center,2253
+134,36,Male,Diabetes,Insulin Therapy,2023-02-02,2023-02-06,Not Recovered,Green Valley Clinic,2331
+135,51,Female,Diabetes,Insulin Therapy,2023-09-17,2023-09-18,Recovered,Green Valley Clinic,3511
+136,52,Female,Heart Disease,Cardiac Medication,2023-04-17,2023-04-27,Recovered,City Hospital,4201
+137,48,Female,Hypertension,Blood Pressure Control,2023-10-27,2023-10-31,Recovered,Central Healthcare,6537
+138,42,Male,Cancer,Chemotherapy,2023-08-22,2023-09-06,Under Treatment,City Hospital,4684
+139,67,Female,Heart Disease,Cardiac Medication,2023-04-12,2023-04-13,Under Treatment,Metro Medical Center,7162
+140,59,Male,Asthma,Inhaler Therapy,2023-08-22,2023-08-31,Not Recovered,Central Healthcare,8720
+141,43,Male,Heart Disease,Cardiac Medication,2023-10-02,2023-10-07,Not Recovered,Central Healthcare,3466
+142,42,Male,Pneumonia,Antibiotics,2023-09-30,2023-10-02,Recovered,City Hospital,2640
+143,81,Female,Asthma,Inhaler Therapy,2023-05-03,2023-05-16,Under Treatment,Metro Medical Center,4308
+144,73,Female,Asthma,Inhaler Therapy,2023-01-10,2023-01-21,Under Treatment,Green Valley Clinic,7282
+145,85,Male,Diabetes,Insulin Therapy,2023-11-06,2023-11-10,Under Treatment,City Hospital,6099
+146,39,Male,Cancer,Chemotherapy,2023-02-18,2023-03-04,Recovered,Metro Medical Center,7693
+147,42,Female,Cancer,Chemotherapy,2023-12-19,2023-12-25,Not Recovered,Metro Medical Center,5665
+148,83,Female,Cancer,Chemotherapy,2023-09-14,2023-09-20,Not Recovered,Metro Medical Center,1918
+149,70,Male,Hypertension,Blood Pressure Control,2023-03-30,2023-04-09,Not Recovered,Green Valley Clinic,5657
+150,78,Female,Pneumonia,Antibiotics,2023-10-07,2023-10-09,Recovered,Central Healthcare,5630
+151,51,Female,Heart Disease,Cardiac Medication,2023-04-17,2023-04-22,Under Treatment,Central Healthcare,9554
+152,78,Female,Pneumonia,Antibiotics,2023-06-08,2023-06-15,Not Recovered,Central Healthcare,5629
+153,81,Female,Cancer,Chemotherapy,2023-02-22,2023-02-26,Under Treatment,Green Valley Clinic,9419
+154,52,Male,Diabetes,Insulin Therapy,2023-03-31,2023-04-08,Recovered,City Hospital,1757
+155,55,Female,Pneumonia,Antibiotics,2023-03-31,2023-04-10,Not Recovered,City Hospital,6683
+156,57,Male,Diabetes,Insulin Therapy,2023-09-12,2023-09-17,Under Treatment,Central Healthcare,6431
+157,60,Female,Cancer,Chemotherapy,2023-10-03,2023-10-07,Under Treatment,Central Healthcare,7981
+158,24,Female,Heart Disease,Cardiac Medication,2023-02-13,2023-02-20,Recovered,City Hospital,2240
+159,22,Female,Pneumonia,Antibiotics,2023-01-16,2023-01-20,Recovered,Metro Medical Center,7119
+160,25,Male,Diabetes,Insulin Therapy,2023-02-24,2023-03-06,Under Treatment,Central Healthcare,9219
+161,31,Female,Heart Disease,Cardiac Medication,2023-06-19,2023-06-28,Not Recovered,City Hospital,8184
+162,81,Male,Asthma,Inhaler Therapy,2023-06-09,2023-06-11,Not Recovered,City Hospital,9013
+163,66,Male,Pneumonia,Antibiotics,2023-07-26,2023-07-28,Recovered,Green Valley Clinic,1852
+164,55,Male,Heart Disease,Cardiac Medication,2023-03-05,2023-03-09,Under Treatment,Green Valley Clinic,8605
+165,52,Male,Pneumonia,Antibiotics,2023-01-19,2023-01-26,Not Recovered,Metro Medical Center,2199
+166,85,Male,Asthma,Inhaler Therapy,2023-08-30,2023-08-31,Under Treatment,Green Valley Clinic,7636
+167,37,Male,Hypertension,Blood Pressure Control,2023-12-22,2023-12-29,Not Recovered,City Hospital,1205
+168,61,Male,Cancer,Chemotherapy,2023-11-29,2023-12-03,Recovered,Green Valley Clinic,896
+169,46,Female,Asthma,Inhaler Therapy,2023-04-28,2023-05-06,Recovered,Green Valley Clinic,7851
+170,29,Male,Pneumonia,Antibiotics,2023-02-01,2023-02-11,Not Recovered,City Hospital,3917
+171,24,Male,Asthma,Inhaler Therapy,2023-03-12,2023-03-16,Not Recovered,City Hospital,2443
+172,63,Male,Hypertension,Blood Pressure Control,2023-05-04,2023-05-15,Not Recovered,Central Healthcare,6276
+173,30,Female,Asthma,Inhaler Therapy,2023-03-15,2023-03-17,Under Treatment,Green Valley Clinic,4394
+174,20,Male,Asthma,Inhaler Therapy,2023-05-07,2023-05-22,Under Treatment,Metro Medical Center,8353
+175,46,Male,Pneumonia,Antibiotics,2023-09-30,2023-10-04,Recovered,Green Valley Clinic,7774
+176,47,Male,Cancer,Chemotherapy,2023-04-10,2023-04-14,Not Recovered,Green Valley Clinic,5708
+177,71,Female,Diabetes,Insulin Therapy,2023-07-14,2023-07-23,Not Recovered,Central Healthcare,5090
+178,67,Female,Asthma,Inhaler Therapy,2023-01-13,2023-01-25,Under Treatment,Green Valley Clinic,8982
+179,66,Male,Pneumonia,Antibiotics,2023-05-31,2023-06-14,Under Treatment,Metro Medical Center,4613
+180,66,Female,Pneumonia,Antibiotics,2023-06-29,2023-07-14,Under Treatment,Central Healthcare,9299
+181,32,Male,Cancer,Chemotherapy,2023-01-20,2023-01-30,Recovered,City Hospital,4568
+182,85,Female,Diabetes,Insulin Therapy,2023-01-08,2023-01-15,Not Recovered,Metro Medical Center,8840
+183,39,Female,Diabetes,Insulin Therapy,2023-12-10,2023-12-24,Not Recovered,Metro Medical Center,7032
+184,45,Male,Heart Disease,Cardiac Medication,2023-10-14,2023-10-22,Under Treatment,City Hospital,2967
+185,28,Female,Pneumonia,Antibiotics,2023-03-27,2023-04-06,Not Recovered,Green Valley Clinic,8604
+186,72,Female,Hypertension,Blood Pressure Control,2023-03-30,2023-04-12,Not Recovered,Central Healthcare,6359
+187,26,Male,Pneumonia,Antibiotics,2023-10-23,2023-11-02,Not Recovered,Metro Medical Center,4598
+188,58,Male,Asthma,Inhaler Therapy,2023-01-20,2023-02-02,Not Recovered,City Hospital,9036
+189,52,Female,Diabetes,Insulin Therapy,2023-05-14,2023-05-28,Under Treatment,Green Valley Clinic,1991
+190,75,Male,Pneumonia,Antibiotics,2023-09-28,2023-10-08,Under Treatment,City Hospital,9171
+191,23,Female,Cancer,Chemotherapy,2023-05-16,2023-05-26,Recovered,City Hospital,7440
+192,28,Male,Diabetes,Insulin Therapy,2023-05-09,2023-05-10,Recovered,City Hospital,7752
+193,65,Male,Cancer,Chemotherapy,2023-08-04,2023-08-09,Recovered,Central Healthcare,6353
+194,71,Female,Pneumonia,Antibiotics,2023-10-18,2023-10-27,Recovered,Central Healthcare,1775
+195,45,Female,Cancer,Chemotherapy,2023-02-06,2023-02-15,Not Recovered,City Hospital,8732
+196,27,Male,Pneumonia,Antibiotics,2023-12-08,2023-12-21,Under Treatment,Central Healthcare,4980
+197,63,Female,Heart Disease,Cardiac Medication,2023-10-11,2023-10-21,Under Treatment,Central Healthcare,3690
+198,74,Male,Hypertension,Blood Pressure Control,2023-04-26,2023-04-30,Under Treatment,City Hospital,8866
+199,18,Male,Hypertension,Blood Pressure Control,2023-11-28,2023-12-07,Under Treatment,Central Healthcare,4659
+200,53,Male,Hypertension,Blood Pressure Control,2023-07-27,2023-08-02,Recovered,Central Healthcare,4669
+201,36,Female,Pneumonia,Antibiotics,2023-06-25,2023-07-09,Not Recovered,City Hospital,704
+202,80,Female,Heart Disease,Cardiac Medication,2023-03-24,2023-04-03,Under Treatment,Metro Medical Center,6316
+203,84,Male,Hypertension,Blood Pressure Control,2023-07-16,2023-07-25,Under Treatment,City Hospital,8200
+204,81,Male,Hypertension,Blood Pressure Control,2023-07-18,2023-07-23,Not Recovered,Metro Medical Center,4193
+205,57,Female,Heart Disease,Cardiac Medication,2023-10-28,2023-11-09,Under Treatment,Green Valley Clinic,5782
+206,34,Female,Pneumonia,Antibiotics,2023-07-06,2023-07-12,Not Recovered,City Hospital,4797
+207,53,Female,Heart Disease,Cardiac Medication,2023-04-30,2023-05-15,Not Recovered,Green Valley Clinic,6374
+208,84,Male,Pneumonia,Antibiotics,2023-06-09,2023-06-21,Not Recovered,Central Healthcare,840
+209,50,Male,Hypertension,Blood Pressure Control,2023-08-21,2023-08-22,Under Treatment,City Hospital,1610
+210,80,Male,Diabetes,Insulin Therapy,2023-12-10,2023-12-15,Recovered,Metro Medical Center,6866
+211,54,Female,Heart Disease,Cardiac Medication,2023-07-03,2023-07-08,Not Recovered,City Hospital,4221
+212,20,Male,Asthma,Inhaler Therapy,2023-10-28,2023-10-30,Under Treatment,Green Valley Clinic,8293
+213,74,Male,Pneumonia,Antibiotics,2023-08-03,2023-08-06,Not Recovered,Metro Medical Center,1071
+214,48,Female,Cancer,Chemotherapy,2023-01-15,2023-01-16,Not Recovered,Metro Medical Center,6020
+215,31,Male,Pneumonia,Antibiotics,2023-11-25,2023-12-10,Not Recovered,City Hospital,2381
+216,49,Male,Asthma,Inhaler Therapy,2023-09-08,2023-09-16,Recovered,Green Valley Clinic,1832
+217,75,Female,Asthma,Inhaler Therapy,2023-07-22,2023-07-23,Recovered,Green Valley Clinic,9466
+218,36,Male,Asthma,Inhaler Therapy,2023-02-21,2023-03-04,Not Recovered,City Hospital,4005
+219,46,Male,Pneumonia,Antibiotics,2023-08-02,2023-08-12,Under Treatment,City Hospital,1809
+220,46,Female,Diabetes,Insulin Therapy,2023-05-19,2023-05-21,Under Treatment,City Hospital,6134
+221,40,Male,Pneumonia,Antibiotics,2023-11-09,2023-11-21,Recovered,Green Valley Clinic,3254
+222,76,Male,Pneumonia,Antibiotics,2023-07-09,2023-07-18,Recovered,Central Healthcare,4792
+223,63,Male,Cancer,Chemotherapy,2023-08-17,2023-08-27,Not Recovered,Central Healthcare,922
+224,74,Female,Pneumonia,Antibiotics,2023-06-17,2023-07-01,Recovered,Green Valley Clinic,8429
+225,75,Female,Diabetes,Insulin Therapy,2023-12-24,2024-01-02,Under Treatment,Metro Medical Center,1950
+226,53,Female,Cancer,Chemotherapy,2023-05-13,2023-05-24,Recovered,Metro Medical Center,6404
+227,85,Male,Hypertension,Blood Pressure Control,2023-10-11,2023-10-18,Recovered,Metro Medical Center,6869
+228,80,Female,Hypertension,Blood Pressure Control,2023-03-19,2023-04-03,Not Recovered,Green Valley Clinic,4358
+229,67,Female,Hypertension,Blood Pressure Control,2023-06-01,2023-06-15,Not Recovered,Green Valley Clinic,6394
+230,42,Female,Cancer,Chemotherapy,2023-06-30,2023-07-15,Recovered,Metro Medical Center,3250
+231,35,Female,Asthma,Inhaler Therapy,2023-10-08,2023-10-10,Recovered,Metro Medical Center,5662
+232,61,Female,Cancer,Chemotherapy,2023-04-05,2023-04-11,Not Recovered,City Hospital,1658
+233,42,Female,Asthma,Inhaler Therapy,2023-01-02,2023-01-12,Not Recovered,Metro Medical Center,2261
+234,18,Male,Asthma,Inhaler Therapy,2023-09-15,2023-09-24,Under Treatment,Central Healthcare,5385
+235,80,Male,Hypertension,Blood Pressure Control,2023-09-05,2023-09-11,Recovered,Metro Medical Center,5089
+236,59,Male,Cancer,Chemotherapy,2023-02-02,2023-02-12,Recovered,City Hospital,8236
+237,75,Male,Asthma,Inhaler Therapy,2023-01-16,2023-01-25,Under Treatment,Metro Medical Center,6399
+238,59,Female,Hypertension,Blood Pressure Control,2023-12-08,2023-12-11,Recovered,Central Healthcare,4208
+239,41,Female,Hypertension,Blood Pressure Control,2023-05-20,2023-05-25,Under Treatment,Central Healthcare,3646
+240,83,Female,Cancer,Chemotherapy,2023-12-16,2023-12-27,Not Recovered,Green Valley Clinic,1050
+241,76,Female,Pneumonia,Antibiotics,2023-10-23,2023-11-02,Recovered,Metro Medical Center,4429
+242,65,Female,Heart Disease,Cardiac Medication,2023-11-10,2023-11-11,Not Recovered,City Hospital,1712
+243,78,Female,Asthma,Inhaler Therapy,2023-12-07,2023-12-19,Under Treatment,Green Valley Clinic,6856
+244,24,Female,Cancer,Chemotherapy,2023-05-12,2023-05-21,Under Treatment,Metro Medical Center,5691
+245,21,Male,Pneumonia,Antibiotics,2023-08-29,2023-09-06,Not Recovered,Central Healthcare,2840
+246,59,Male,Heart Disease,Cardiac Medication,2023-04-15,2023-04-16,Recovered,City Hospital,8645
+247,70,Male,Cancer,Chemotherapy,2023-12-15,2023-12-19,Recovered,City Hospital,9226
+248,42,Male,Diabetes,Insulin Therapy,2023-06-29,2023-07-13,Under Treatment,Metro Medical Center,8878
+249,58,Male,Diabetes,Insulin Therapy,2023-08-14,2023-08-22,Not Recovered,Green Valley Clinic,3389
+250,69,Male,Hypertension,Blood Pressure Control,2023-11-08,2023-11-20,Recovered,City Hospital,3436
+251,34,Male,Asthma,Inhaler Therapy,2023-08-24,2023-09-02,Under Treatment,City Hospital,4115
+252,81,Female,Heart Disease,Cardiac Medication,2023-07-09,2023-07-11,Under Treatment,City Hospital,6939
+253,43,Male,Diabetes,Insulin Therapy,2023-06-30,2023-07-14,Under Treatment,Metro Medical Center,5605
+254,18,Male,Hypertension,Blood Pressure Control,2023-11-18,2023-12-01,Under Treatment,Metro Medical Center,4473
+255,65,Female,Cancer,Chemotherapy,2023-06-05,2023-06-06,Recovered,City Hospital,8500
+256,78,Female,Pneumonia,Antibiotics,2023-08-01,2023-08-08,Recovered,City Hospital,3417
+257,39,Male,Hypertension,Blood Pressure Control,2023-01-16,2023-01-28,Not Recovered,City Hospital,3125
+258,56,Male,Cancer,Chemotherapy,2023-03-21,2023-03-31,Under Treatment,Metro Medical Center,8153
+259,51,Male,Asthma,Inhaler Therapy,2023-07-23,2023-07-29,Not Recovered,Central Healthcare,5246
+260,21,Male,Cancer,Chemotherapy,2023-04-21,2023-04-27,Recovered,Central Healthcare,6683
+261,31,Female,Heart Disease,Cardiac Medication,2023-04-18,2023-05-03,Recovered,Metro Medical Center,6850
+262,60,Female,Diabetes,Insulin Therapy,2023-11-15,2023-11-19,Recovered,City Hospital,1575
+263,75,Female,Asthma,Inhaler Therapy,2023-12-21,2023-12-27,Not Recovered,City Hospital,5951
+264,26,Female,Heart Disease,Cardiac Medication,2023-02-02,2023-02-12,Recovered,City Hospital,8493
+265,19,Male,Cancer,Chemotherapy,2023-10-04,2023-10-18,Not Recovered,Green Valley Clinic,4234
+266,34,Female,Diabetes,Insulin Therapy,2023-07-02,2023-07-12,Under Treatment,Metro Medical Center,6299
+267,21,Female,Pneumonia,Antibiotics,2023-06-19,2023-06-22,Under Treatment,Central Healthcare,4846
+268,80,Female,Diabetes,Insulin Therapy,2023-05-18,2023-05-21,Not Recovered,Central Healthcare,767
+269,24,Female,Heart Disease,Cardiac Medication,2023-11-12,2023-11-16,Under Treatment,Green Valley Clinic,9190
+270,64,Male,Heart Disease,Cardiac Medication,2023-04-21,2023-05-03,Not Recovered,Metro Medical Center,3126
+271,50,Female,Heart Disease,Cardiac Medication,2023-11-04,2023-11-09,Recovered,City Hospital,3386
+272,31,Male,Diabetes,Insulin Therapy,2023-12-21,2023-12-30,Not Recovered,Central Healthcare,1256
+273,54,Female,Hypertension,Blood Pressure Control,2023-03-08,2023-03-13,Not Recovered,City Hospital,5250
+274,28,Female,Heart Disease,Cardiac Medication,2023-05-08,2023-05-11,Under Treatment,Green Valley Clinic,3747
+275,37,Male,Heart Disease,Cardiac Medication,2023-04-27,2023-05-11,Under Treatment,Green Valley Clinic,5432
+276,52,Male,Diabetes,Insulin Therapy,2023-03-17,2023-03-30,Recovered,City Hospital,7268
+277,44,Female,Diabetes,Insulin Therapy,2023-02-13,2023-02-15,Recovered,Central Healthcare,9919
+278,61,Male,Hypertension,Blood Pressure Control,2023-06-03,2023-06-12,Not Recovered,Central Healthcare,2473
+279,66,Female,Cancer,Chemotherapy,2023-10-20,2023-10-22,Under Treatment,Central Healthcare,6620
+280,23,Male,Heart Disease,Cardiac Medication,2023-03-28,2023-04-03,Under Treatment,City Hospital,9944
+281,58,Female,Asthma,Inhaler Therapy,2023-08-04,2023-08-09,Not Recovered,Metro Medical Center,7557
+282,29,Male,Asthma,Inhaler Therapy,2023-10-03,2023-10-15,Recovered,Green Valley Clinic,2007
+283,83,Female,Hypertension,Blood Pressure Control,2023-10-14,2023-10-26,Recovered,City Hospital,7578
+284,53,Male,Diabetes,Insulin Therapy,2023-09-26,2023-10-03,Under Treatment,Central Healthcare,7041
+285,48,Female,Hypertension,Blood Pressure Control,2023-01-21,2023-01-27,Recovered,Green Valley Clinic,8659
+286,41,Male,Asthma,Inhaler Therapy,2023-12-17,2023-12-22,Under Treatment,Green Valley Clinic,5288
+287,77,Male,Pneumonia,Antibiotics,2023-02-16,2023-02-28,Recovered,Metro Medical Center,1675
+288,62,Male,Heart Disease,Cardiac Medication,2023-03-20,2023-03-24,Not Recovered,Central Healthcare,6174
+289,69,Female,Asthma,Inhaler Therapy,2023-08-06,2023-08-08,Not Recovered,City Hospital,5386
+290,61,Female,Asthma,Inhaler Therapy,2023-02-24,2023-02-25,Not Recovered,City Hospital,6377
+291,60,Male,Hypertension,Blood Pressure Control,2023-12-27,2023-12-28,Recovered,Metro Medical Center,5749
+292,78,Male,Heart Disease,Cardiac Medication,2023-06-22,2023-07-03,Not Recovered,Metro Medical Center,5030
+293,82,Female,Cancer,Chemotherapy,2023-01-11,2023-01-17,Recovered,Central Healthcare,4663
+294,30,Male,Cancer,Chemotherapy,2023-07-05,2023-07-19,Recovered,Metro Medical Center,3121
+295,79,Male,Pneumonia,Antibiotics,2023-06-18,2023-06-24,Recovered,Green Valley Clinic,2802
+296,73,Female,Pneumonia,Antibiotics,2023-01-06,2023-01-10,Not Recovered,Green Valley Clinic,6115
+297,32,Male,Hypertension,Blood Pressure Control,2023-08-29,2023-09-06,Not Recovered,City Hospital,6962
+298,74,Female,Heart Disease,Cardiac Medication,2023-08-17,2023-08-26,Not Recovered,Green Valley Clinic,8697
+299,26,Female,Diabetes,Insulin Therapy,2023-11-03,2023-11-12,Recovered,Metro Medical Center,1055
+300,41,Male,Hypertension,Blood Pressure Control,2023-09-28,2023-10-12,Under Treatment,Central Healthcare,2110
+301,61,Female,Pneumonia,Antibiotics,2023-07-30,2023-08-06,Recovered,Metro Medical Center,2016
+302,57,Male,Pneumonia,Antibiotics,2023-11-24,2023-11-26,Under Treatment,City Hospital,8475
+303,24,Female,Hypertension,Blood Pressure Control,2023-06-23,2023-07-02,Not Recovered,City Hospital,7119
+304,30,Female,Diabetes,Insulin Therapy,2023-11-19,2023-11-22,Not Recovered,Central Healthcare,4999
+305,80,Male,Diabetes,Insulin Therapy,2023-06-20,2023-06-22,Recovered,Central Healthcare,7420
+306,39,Male,Heart Disease,Cardiac Medication,2023-08-08,2023-08-21,Recovered,Green Valley Clinic,9224
+307,57,Female,Heart Disease,Cardiac Medication,2023-11-08,2023-11-11,Under Treatment,Green Valley Clinic,9823
+308,49,Male,Heart Disease,Cardiac Medication,2023-09-30,2023-10-02,Under Treatment,Green Valley Clinic,3698
+309,28,Female,Hypertension,Blood Pressure Control,2023-01-23,2023-01-30,Not Recovered,City Hospital,7536
+310,55,Male,Cancer,Chemotherapy,2023-05-03,2023-05-09,Under Treatment,City Hospital,1368
+311,50,Male,Diabetes,Insulin Therapy,2023-04-03,2023-04-09,Recovered,Central Healthcare,9898
+312,60,Female,Diabetes,Insulin Therapy,2023-02-05,2023-02-17,Recovered,Green Valley Clinic,6310
+313,22,Male,Diabetes,Insulin Therapy,2023-08-13,2023-08-21,Not Recovered,Central Healthcare,2499
+314,83,Female,Asthma,Inhaler Therapy,2023-12-17,2023-12-21,Under Treatment,Green Valley Clinic,4732
+315,82,Male,Asthma,Inhaler Therapy,2023-03-28,2023-04-05,Recovered,City Hospital,4207
+316,45,Male,Asthma,Inhaler Therapy,2023-07-05,2023-07-18,Recovered,Metro Medical Center,3289
+317,81,Female,Pneumonia,Antibiotics,2023-06-23,2023-07-03,Recovered,Central Healthcare,8321
+318,77,Male,Diabetes,Insulin Therapy,2023-03-05,2023-03-08,Recovered,Metro Medical Center,2392
+319,52,Male,Heart Disease,Cardiac Medication,2023-06-18,2023-06-27,Not Recovered,Central Healthcare,7936
+320,19,Female,Cancer,Chemotherapy,2023-02-10,2023-02-15,Under Treatment,Green Valley Clinic,8624
+321,30,Male,Heart Disease,Cardiac Medication,2023-03-11,2023-03-12,Not Recovered,Green Valley Clinic,9395
+322,45,Female,Heart Disease,Cardiac Medication,2023-07-21,2023-08-03,Not Recovered,City Hospital,1937
+323,33,Female,Asthma,Inhaler Therapy,2023-06-02,2023-06-04,Under Treatment,City Hospital,9087
+324,64,Male,Diabetes,Insulin Therapy,2023-06-03,2023-06-11,Not Recovered,Central Healthcare,2457
+325,81,Female,Diabetes,Insulin Therapy,2023-05-29,2023-06-04,Recovered,City Hospital,8743
+326,48,Female,Asthma,Inhaler Therapy,2023-04-26,2023-05-08,Recovered,Central Healthcare,4026
+327,39,Female,Hypertension,Blood Pressure Control,2023-09-24,2023-10-05,Under Treatment,City Hospital,8014
+328,28,Male,Diabetes,Insulin Therapy,2023-03-09,2023-03-23,Not Recovered,Green Valley Clinic,9154
+329,41,Female,Pneumonia,Antibiotics,2023-05-28,2023-06-12,Recovered,Metro Medical Center,5716
+330,69,Male,Heart Disease,Cardiac Medication,2023-06-14,2023-06-17,Recovered,Green Valley Clinic,3179
+331,72,Female,Cancer,Chemotherapy,2023-12-10,2023-12-16,Recovered,Metro Medical Center,8773
+332,57,Female,Pneumonia,Antibiotics,2023-08-05,2023-08-06,Not Recovered,Green Valley Clinic,555
+333,51,Male,Cancer,Chemotherapy,2023-07-13,2023-07-18,Under Treatment,City Hospital,6717
+334,44,Male,Pneumonia,Antibiotics,2023-11-06,2023-11-12,Recovered,Central Healthcare,7199
+335,37,Male,Cancer,Chemotherapy,2023-06-11,2023-06-22,Recovered,Central Healthcare,3843
+336,49,Male,Hypertension,Blood Pressure Control,2023-03-31,2023-04-05,Not Recovered,Central Healthcare,4460
+337,25,Female,Pneumonia,Antibiotics,2023-08-31,2023-09-12,Recovered,Metro Medical Center,1743
+338,21,Female,Cancer,Chemotherapy,2023-12-25,2024-01-03,Under Treatment,Metro Medical Center,2663
+339,26,Female,Hypertension,Blood Pressure Control,2023-05-17,2023-05-22,Not Recovered,Metro Medical Center,8675
+340,43,Female,Heart Disease,Cardiac Medication,2023-09-26,2023-09-27,Under Treatment,Metro Medical Center,5649
+341,53,Male,Hypertension,Blood Pressure Control,2023-10-24,2023-11-08,Recovered,Central Healthcare,9085
+342,32,Male,Diabetes,Insulin Therapy,2023-10-08,2023-10-11,Recovered,City Hospital,2589
+343,27,Female,Cancer,Chemotherapy,2023-03-16,2023-03-30,Not Recovered,Green Valley Clinic,2739
+344,36,Female,Heart Disease,Cardiac Medication,2023-09-04,2023-09-14,Recovered,Central Healthcare,5230
+345,74,Male,Hypertension,Blood Pressure Control,2023-04-09,2023-04-10,Not Recovered,Central Healthcare,5670
+346,22,Female,Pneumonia,Antibiotics,2023-12-12,2023-12-20,Not Recovered,Green Valley Clinic,8849
+347,79,Male,Asthma,Inhaler Therapy,2023-06-27,2023-06-30,Recovered,City Hospital,2817
+348,25,Male,Hypertension,Blood Pressure Control,2023-11-01,2023-11-05,Recovered,Metro Medical Center,5812
+349,83,Male,Cancer,Chemotherapy,2023-06-24,2023-07-04,Under Treatment,City Hospital,3240
+350,60,Male,Hypertension,Blood Pressure Control,2023-02-04,2023-02-06,Not Recovered,City Hospital,5142
+351,63,Female,Pneumonia,Antibiotics,2023-05-04,2023-05-14,Recovered,City Hospital,8752
+352,21,Male,Heart Disease,Cardiac Medication,2023-10-26,2023-11-05,Not Recovered,Central Healthcare,6749
+353,32,Female,Asthma,Inhaler Therapy,2023-04-16,2023-04-17,Recovered,City Hospital,3902
+354,40,Male,Diabetes,Insulin Therapy,2023-08-01,2023-08-14,Not Recovered,Green Valley Clinic,5723
+355,55,Male,Asthma,Inhaler Therapy,2023-04-13,2023-04-18,Recovered,Metro Medical Center,726
+356,56,Male,Asthma,Inhaler Therapy,2023-12-02,2023-12-08,Under Treatment,Metro Medical Center,6833
+357,43,Male,Diabetes,Insulin Therapy,2023-09-10,2023-09-18,Recovered,Central Healthcare,3842
+358,69,Male,Hypertension,Blood Pressure Control,2023-04-05,2023-04-11,Recovered,City Hospital,786
+359,54,Male,Pneumonia,Antibiotics,2023-05-24,2023-05-31,Under Treatment,Central Healthcare,5851
+360,65,Female,Pneumonia,Antibiotics,2023-09-25,2023-10-07,Under Treatment,Central Healthcare,7583
+361,76,Female,Pneumonia,Antibiotics,2023-11-06,2023-11-10,Recovered,Metro Medical Center,2924
+362,30,Male,Asthma,Inhaler Therapy,2023-12-07,2023-12-14,Recovered,Metro Medical Center,1632
+363,18,Female,Cancer,Chemotherapy,2023-08-05,2023-08-20,Under Treatment,Green Valley Clinic,1952
+364,18,Female,Diabetes,Insulin Therapy,2023-04-25,2023-05-07,Under Treatment,City Hospital,5739
+365,77,Male,Heart Disease,Cardiac Medication,2023-04-03,2023-04-12,Recovered,Metro Medical Center,3491
+366,38,Female,Hypertension,Blood Pressure Control,2023-08-31,2023-09-09,Under Treatment,Metro Medical Center,6744
+367,68,Female,Pneumonia,Antibiotics,2023-12-25,2024-01-08,Recovered,Green Valley Clinic,8094
+368,40,Female,Hypertension,Blood Pressure Control,2023-08-26,2023-08-28,Not Recovered,Green Valley Clinic,4115
+369,82,Female,Heart Disease,Cardiac Medication,2023-02-17,2023-02-27,Recovered,City Hospital,4024
+370,32,Female,Asthma,Inhaler Therapy,2023-05-15,2023-05-17,Not Recovered,Metro Medical Center,1803
+371,80,Male,Hypertension,Blood Pressure Control,2023-08-18,2023-08-30,Under Treatment,Green Valley Clinic,2674
+372,51,Female,Pneumonia,Antibiotics,2023-03-24,2023-03-29,Under Treatment,Central Healthcare,4788
+373,25,Male,Diabetes,Insulin Therapy,2023-03-31,2023-04-10,Recovered,Central Healthcare,5944
+374,84,Male,Diabetes,Insulin Therapy,2023-07-03,2023-07-08,Recovered,Green Valley Clinic,7168
+375,26,Male,Pneumonia,Antibiotics,2023-09-02,2023-09-03,Under Treatment,Metro Medical Center,3342
+376,44,Female,Asthma,Inhaler Therapy,2023-12-28,2023-12-29,Not Recovered,Green Valley Clinic,1395
+377,37,Male,Asthma,Inhaler Therapy,2023-04-16,2023-04-24,Not Recovered,City Hospital,9721
+378,50,Male,Hypertension,Blood Pressure Control,2023-03-27,2023-03-30,Recovered,Central Healthcare,5918
+379,30,Male,Heart Disease,Cardiac Medication,2023-08-05,2023-08-06,Not Recovered,City Hospital,9217
+380,65,Male,Asthma,Inhaler Therapy,2023-01-29,2023-02-02,Under Treatment,Green Valley Clinic,2410
+381,28,Male,Hypertension,Blood Pressure Control,2023-05-24,2023-06-08,Under Treatment,City Hospital,3516
+382,38,Female,Heart Disease,Cardiac Medication,2023-02-21,2023-03-08,Not Recovered,Green Valley Clinic,6232
+383,53,Female,Diabetes,Insulin Therapy,2023-09-22,2023-10-06,Under Treatment,Metro Medical Center,5955
+384,52,Female,Cancer,Chemotherapy,2023-06-30,2023-07-01,Not Recovered,Green Valley Clinic,6827
+385,27,Female,Hypertension,Blood Pressure Control,2023-07-06,2023-07-07,Recovered,Metro Medical Center,4595
+386,30,Male,Asthma,Inhaler Therapy,2023-04-02,2023-04-13,Under Treatment,City Hospital,9248
+387,43,Female,Diabetes,Insulin Therapy,2023-02-13,2023-02-26,Under Treatment,City Hospital,1326
+388,75,Male,Diabetes,Insulin Therapy,2023-05-13,2023-05-21,Not Recovered,Metro Medical Center,1018
+389,82,Female,Asthma,Inhaler Therapy,2023-10-04,2023-10-12,Recovered,City Hospital,7251
+390,24,Female,Asthma,Inhaler Therapy,2023-04-07,2023-04-13,Under Treatment,Metro Medical Center,7562
+391,23,Male,Asthma,Inhaler Therapy,2023-04-13,2023-04-25,Recovered,Green Valley Clinic,5228
+392,84,Male,Heart Disease,Cardiac Medication,2023-04-18,2023-05-01,Under Treatment,Metro Medical Center,9156
+393,59,Female,Heart Disease,Cardiac Medication,2023-11-29,2023-12-10,Recovered,Green Valley Clinic,8181
+394,48,Female,Asthma,Inhaler Therapy,2023-12-28,2023-12-31,Not Recovered,Green Valley Clinic,4940
+395,66,Female,Diabetes,Insulin Therapy,2023-10-30,2023-11-12,Under Treatment,Green Valley Clinic,7861
+396,27,Male,Cancer,Chemotherapy,2023-08-23,2023-09-02,Recovered,Central Healthcare,8853
+397,50,Female,Cancer,Chemotherapy,2023-09-06,2023-09-10,Not Recovered,City Hospital,1317
+398,32,Male,Asthma,Inhaler Therapy,2023-03-18,2023-03-29,Not Recovered,Metro Medical Center,3601
+399,34,Male,Asthma,Inhaler Therapy,2023-10-18,2023-10-30,Under Treatment,Central Healthcare,4954
+400,48,Female,Asthma,Inhaler Therapy,2023-10-17,2023-10-25,Not Recovered,City Hospital,5773
+401,43,Female,Diabetes,Insulin Therapy,2023-02-01,2023-02-15,Not Recovered,City Hospital,3972
+402,35,Male,Pneumonia,Antibiotics,2023-08-24,2023-08-28,Recovered,Green Valley Clinic,4885
+403,54,Female,Diabetes,Insulin Therapy,2023-01-09,2023-01-16,Recovered,Green Valley Clinic,9122
+404,84,Female,Diabetes,Insulin Therapy,2023-02-08,2023-02-17,Under Treatment,Green Valley Clinic,1765
+405,34,Female,Hypertension,Blood Pressure Control,2023-08-06,2023-08-14,Under Treatment,Metro Medical Center,5511
+406,18,Male,Diabetes,Insulin Therapy,2023-08-05,2023-08-15,Under Treatment,Green Valley Clinic,9418
+407,41,Male,Cancer,Chemotherapy,2023-11-23,2023-11-25,Recovered,City Hospital,6133
+408,20,Female,Cancer,Chemotherapy,2023-07-10,2023-07-18,Under Treatment,Metro Medical Center,4306
+409,47,Female,Hypertension,Blood Pressure Control,2023-01-12,2023-01-21,Under Treatment,City Hospital,9391
+410,18,Male,Diabetes,Insulin Therapy,2023-05-14,2023-05-22,Not Recovered,Metro Medical Center,4346
+411,29,Female,Diabetes,Insulin Therapy,2023-06-20,2023-06-30,Recovered,Green Valley Clinic,5511
+412,81,Female,Heart Disease,Cardiac Medication,2023-06-06,2023-06-21,Under Treatment,City Hospital,8100
+413,60,Male,Cancer,Chemotherapy,2023-12-12,2023-12-23,Not Recovered,Metro Medical Center,5292
+414,84,Male,Heart Disease,Cardiac Medication,2023-07-23,2023-08-02,Not Recovered,Metro Medical Center,8258
+415,77,Male,Hypertension,Blood Pressure Control,2023-10-11,2023-10-12,Recovered,Central Healthcare,1918
+416,60,Female,Pneumonia,Antibiotics,2023-10-21,2023-10-26,Recovered,City Hospital,2709
+417,20,Male,Pneumonia,Antibiotics,2023-06-16,2023-06-28,Recovered,Green Valley Clinic,7350
+418,49,Female,Diabetes,Insulin Therapy,2023-03-07,2023-03-14,Recovered,Central Healthcare,8645
+419,38,Male,Cancer,Chemotherapy,2023-05-06,2023-05-13,Under Treatment,Metro Medical Center,7317
+420,56,Female,Hypertension,Blood Pressure Control,2023-08-26,2023-09-08,Recovered,City Hospital,978
+421,22,Female,Diabetes,Insulin Therapy,2023-10-23,2023-11-05,Not Recovered,Central Healthcare,3496
+422,40,Male,Pneumonia,Antibiotics,2023-11-01,2023-11-02,Under Treatment,Metro Medical Center,1203
+423,19,Male,Cancer,Chemotherapy,2023-02-20,2023-02-23,Not Recovered,Central Healthcare,3794
+424,72,Female,Pneumonia,Antibiotics,2023-05-09,2023-05-19,Under Treatment,City Hospital,9815
+425,62,Male,Asthma,Inhaler Therapy,2023-11-27,2023-12-04,Not Recovered,Metro Medical Center,3114
+426,72,Male,Cancer,Chemotherapy,2023-02-28,2023-03-08,Recovered,Central Healthcare,9212
+427,64,Male,Pneumonia,Antibiotics,2023-08-18,2023-09-01,Under Treatment,Metro Medical Center,4755
+428,50,Male,Cancer,Chemotherapy,2023-08-13,2023-08-24,Under Treatment,Metro Medical Center,9691
+429,27,Male,Asthma,Inhaler Therapy,2023-05-13,2023-05-22,Recovered,City Hospital,7200
+430,49,Male,Hypertension,Blood Pressure Control,2023-06-01,2023-06-06,Not Recovered,Central Healthcare,4860
+431,78,Female,Heart Disease,Cardiac Medication,2023-05-01,2023-05-11,Not Recovered,Metro Medical Center,3207
+432,39,Female,Asthma,Inhaler Therapy,2023-02-19,2023-02-28,Not Recovered,Green Valley Clinic,9976
+433,32,Female,Hypertension,Blood Pressure Control,2023-09-26,2023-09-28,Under Treatment,Metro Medical Center,9106
+434,60,Male,Pneumonia,Antibiotics,2023-12-28,2023-12-31,Under Treatment,Metro Medical Center,4126
+435,25,Female,Hypertension,Blood Pressure Control,2023-09-28,2023-10-02,Recovered,City Hospital,1427
+436,68,Male,Asthma,Inhaler Therapy,2023-02-26,2023-03-04,Not Recovered,Metro Medical Center,5319
+437,21,Female,Cancer,Chemotherapy,2023-09-30,2023-10-02,Recovered,Metro Medical Center,9412
+438,36,Male,Hypertension,Blood Pressure Control,2023-06-27,2023-06-29,Recovered,City Hospital,5772
+439,76,Male,Heart Disease,Cardiac Medication,2023-02-22,2023-03-04,Recovered,Metro Medical Center,3458
+440,71,Female,Hypertension,Blood Pressure Control,2023-05-05,2023-05-18,Under Treatment,Central Healthcare,5604
+441,54,Male,Heart Disease,Cardiac Medication,2023-08-07,2023-08-21,Recovered,Central Healthcare,9945
+442,29,Female,Cancer,Chemotherapy,2023-08-02,2023-08-14,Under Treatment,Green Valley Clinic,2968
+443,81,Female,Cancer,Chemotherapy,2023-07-31,2023-08-13,Under Treatment,Green Valley Clinic,4977
+444,19,Female,Heart Disease,Cardiac Medication,2023-11-05,2023-11-11,Not Recovered,Metro Medical Center,3183
+445,34,Male,Pneumonia,Antibiotics,2023-04-14,2023-04-27,Recovered,Green Valley Clinic,1129
+446,54,Female,Heart Disease,Cardiac Medication,2023-08-05,2023-08-15,Not Recovered,Green Valley Clinic,4178
+447,42,Male,Heart Disease,Cardiac Medication,2023-04-13,2023-04-18,Not Recovered,Green Valley Clinic,6620
+448,35,Female,Diabetes,Insulin Therapy,2023-03-10,2023-03-23,Not Recovered,Green Valley Clinic,3001
+449,72,Male,Diabetes,Insulin Therapy,2023-08-04,2023-08-06,Not Recovered,City Hospital,7793
+450,54,Male,Diabetes,Insulin Therapy,2023-08-08,2023-08-11,Under Treatment,City Hospital,5421
+451,31,Female,Asthma,Inhaler Therapy,2023-05-03,2023-05-09,Under Treatment,Central Healthcare,5872
+452,55,Female,Hypertension,Blood Pressure Control,2023-03-28,2023-04-11,Not Recovered,Green Valley Clinic,1758
+453,31,Male,Cancer,Chemotherapy,2023-05-16,2023-05-25,Under Treatment,City Hospital,3207
+454,21,Female,Hypertension,Blood Pressure Control,2023-06-04,2023-06-12,Recovered,Central Healthcare,2628
+455,48,Male,Hypertension,Blood Pressure Control,2023-03-08,2023-03-09,Under Treatment,Metro Medical Center,8970
+456,54,Male,Diabetes,Insulin Therapy,2023-10-04,2023-10-12,Not Recovered,City Hospital,7056
+457,64,Male,Diabetes,Insulin Therapy,2023-10-08,2023-10-13,Recovered,City Hospital,4468
+458,67,Female,Diabetes,Insulin Therapy,2023-09-04,2023-09-19,Under Treatment,Central Healthcare,3956
+459,45,Female,Hypertension,Blood Pressure Control,2023-04-07,2023-04-12,Under Treatment,City Hospital,3097
+460,53,Male,Pneumonia,Antibiotics,2023-02-05,2023-02-17,Under Treatment,Metro Medical Center,6476
+461,30,Female,Asthma,Inhaler Therapy,2023-02-26,2023-03-03,Under Treatment,Central Healthcare,8126
+462,33,Male,Pneumonia,Antibiotics,2023-02-18,2023-02-25,Under Treatment,Central Healthcare,1681
+463,79,Female,Asthma,Inhaler Therapy,2023-09-22,2023-09-25,Under Treatment,Green Valley Clinic,4710
+464,77,Female,Hypertension,Blood Pressure Control,2023-03-15,2023-03-27,Under Treatment,Metro Medical Center,9095
+465,69,Male,Hypertension,Blood Pressure Control,2023-05-01,2023-05-15,Not Recovered,Green Valley Clinic,6251
+466,45,Female,Diabetes,Insulin Therapy,2023-02-23,2023-03-01,Not Recovered,Green Valley Clinic,1420
+467,74,Female,Heart Disease,Cardiac Medication,2023-11-11,2023-11-26,Recovered,Metro Medical Center,890
+468,47,Male,Heart Disease,Cardiac Medication,2023-01-17,2023-01-27,Under Treatment,Metro Medical Center,4452
+469,83,Male,Heart Disease,Cardiac Medication,2023-01-30,2023-02-07,Recovered,City Hospital,8660
+470,63,Male,Asthma,Inhaler Therapy,2023-09-15,2023-09-30,Recovered,City Hospital,6305
+471,21,Male,Diabetes,Insulin Therapy,2023-01-04,2023-01-05,Under Treatment,Central Healthcare,6182
+472,59,Female,Cancer,Chemotherapy,2023-09-06,2023-09-14,Under Treatment,Metro Medical Center,3241
+473,73,Female,Heart Disease,Cardiac Medication,2023-12-29,2024-01-08,Not Recovered,Metro Medical Center,9114
+474,49,Male,Cancer,Chemotherapy,2023-07-09,2023-07-11,Recovered,Green Valley Clinic,4087
+475,31,Female,Pneumonia,Antibiotics,2023-05-05,2023-05-17,Not Recovered,Central Healthcare,7104
+476,31,Male,Cancer,Chemotherapy,2023-05-05,2023-05-14,Under Treatment,Central Healthcare,2673
+477,35,Female,Hypertension,Blood Pressure Control,2023-04-24,2023-05-02,Under Treatment,Central Healthcare,894
+478,83,Female,Heart Disease,Cardiac Medication,2023-01-25,2023-02-07,Not Recovered,Metro Medical Center,3173
+479,30,Male,Asthma,Inhaler Therapy,2023-06-08,2023-06-18,Not Recovered,City Hospital,4879
+480,46,Male,Cancer,Chemotherapy,2023-05-13,2023-05-27,Under Treatment,Green Valley Clinic,5534
+481,28,Male,Pneumonia,Antibiotics,2023-03-08,2023-03-20,Not Recovered,City Hospital,4003
+482,41,Female,Asthma,Inhaler Therapy,2023-12-26,2023-12-29,Under Treatment,Central Healthcare,9203
+483,49,Male,Hypertension,Blood Pressure Control,2023-06-05,2023-06-19,Under Treatment,Central Healthcare,4796
+484,67,Female,Cancer,Chemotherapy,2023-09-23,2023-10-03,Not Recovered,Central Healthcare,3987
+485,82,Female,Heart Disease,Cardiac Medication,2023-04-07,2023-04-14,Under Treatment,Metro Medical Center,3849
+486,20,Male,Hypertension,Blood Pressure Control,2023-11-30,2023-12-09,Not Recovered,Metro Medical Center,6762
+487,47,Male,Asthma,Inhaler Therapy,2023-03-01,2023-03-12,Recovered,Metro Medical Center,2652
+488,80,Female,Cancer,Chemotherapy,2023-07-08,2023-07-09,Under Treatment,City Hospital,4804
+489,79,Female,Pneumonia,Antibiotics,2023-11-22,2023-11-27,Under Treatment,Central Healthcare,6854
+490,26,Female,Diabetes,Insulin Therapy,2023-12-15,2023-12-29,Not Recovered,Metro Medical Center,5417
+491,63,Male,Pneumonia,Antibiotics,2023-11-06,2023-11-15,Not Recovered,City Hospital,7484
+492,26,Male,Diabetes,Insulin Therapy,2023-07-09,2023-07-24,Under Treatment,Green Valley Clinic,9358
+493,82,Female,Hypertension,Blood Pressure Control,2023-08-12,2023-08-19,Not Recovered,Metro Medical Center,9435
+494,26,Male,Cancer,Chemotherapy,2023-04-16,2023-04-22,Recovered,Metro Medical Center,9372
+495,21,Male,Cancer,Chemotherapy,2023-02-25,2023-03-09,Not Recovered,City Hospital,4345
+496,44,Male,Pneumonia,Antibiotics,2023-03-30,2023-03-31,Under Treatment,Green Valley Clinic,4442
+497,35,Male,Diabetes,Insulin Therapy,2023-08-03,2023-08-12,Under Treatment,Metro Medical Center,3962
+498,51,Male,Cancer,Chemotherapy,2023-06-03,2023-06-17,Recovered,Green Valley Clinic,8179
+499,63,Male,Hypertension,Blood Pressure Control,2023-03-14,2023-03-26,Not Recovered,Green Valley Clinic,7712
+500,48,Male,Pneumonia,Antibiotics,2023-02-27,2023-03-09,Under Treatment,City Hospital,4276
